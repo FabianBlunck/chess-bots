@@ -1,0 +1,8 @@
+.vscode
+__pycache__
+ruff.toml
+uv.lock
+.venv
+dist
+training.log
+models
